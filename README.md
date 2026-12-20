@@ -25,7 +25,7 @@
 | Proyecto | Qué es |
 |---|---|
 | 🎧 [**Cuentos para escuchar**](https://github.com/Cristian8712/cuentos-para-escuchar) | App web de audiocuentos largos para dormir, creados a medida y leídos en voz alta para niños. |
-| 🤖 **Robot de la tablet** | Asistente con cara animada que le da una segunda vida a una tablet Android vieja. |
+| 🤖 [**Robi**](https://github.com/Cristian8712/robi-asistente) | Asistente de voz con cara de robot animada que le da una segunda vida a una tablet Android vieja. |
 
 ### 🧰 Tecnologías
 
