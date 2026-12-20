@@ -24,7 +24,7 @@
 
 | Proyecto | Qué es |
 |---|---|
-| 🎧 **Cuentos para escuchar** | App de audiocuentos largos para dormir, pensada para mis hijas. |
+| 🎧 [**Cuentos para escuchar**](https://github.com/Cristian8712/cuentos-para-escuchar) | App web de audiocuentos largos para dormir, creados a medida y leídos en voz alta para niños. |
 | 🤖 **Robot de la tablet** | Asistente con cara animada que le da una segunda vida a una tablet Android vieja. |
 
 ### 🧰 Tecnologías
