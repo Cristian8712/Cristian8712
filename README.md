@@ -20,6 +20,22 @@
 - 📚 Estudio desarrollo de software: **Programación, Bases de Datos, Entornos de Desarrollo y Lenguaje de Marcas**.
 - 🛠️ Aquí subo mis prácticas de clase y mis proyectos personales.
 
+### 🚧 En desarrollo
+
+<table>
+<tr>
+<td width="100%">
+
+#### ⚙️ NexoMant · Proyecto final
+
+**Aplicación de gestión de mantenimiento industrial (GMAO).** Mi proyecto intermodular, donde junto mis años en el mundo del mantenimiento con lo que estoy aprendiendo de programación: una herramienta pensada desde el taller para el día a día de un equipo de mantenimiento.
+
+<img src="https://img.shields.io/badge/estado-en_desarrollo-f0a500?style=flat-square" /> <img src="https://img.shields.io/badge/tipo-proyecto_intermodular-8957e5?style=flat-square" /> <img src="https://img.shields.io/badge/código-privado_hasta_su_presentación-6e7681?style=flat-square&logo=lock&logoColor=white" />
+
+</td>
+</tr>
+</table>
+
 ### 🚀 Proyectos personales
 
 | Proyecto | Qué es |
