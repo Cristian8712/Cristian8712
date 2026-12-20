@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=600&lines=¡Hola!+Soy+Cristian+👋;Estudiante+de+desarrollo+de+software;Java+·+Bases+de+datos+·+Web;Me+gusta+crear+cosas+que+se+usen+en+casa" alt="Presentación animada" />
+<h1>¡Hola! Soy Cristian 👋</h1>
+<p><b>Estudiante de desarrollo de software</b> · Java · Bases de datos · Web</p>
+<p><i>Me gusta crear cosas que se usen en casa</i></p>
 
 <p>
   <img src="https://img.shields.io/badge/📍-Alagón,_Zaragoza-1f6feb?style=flat-square" />
