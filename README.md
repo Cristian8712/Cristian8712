@@ -1,11 +1,11 @@
 <div align="center">
 
 <h1>¡Hola! Soy Cristian 👋</h1>
-<p><b>Estudiante de desarrollo de software</b> · Java · Bases de datos · Web</p>
-<p><i>Me gusta crear cosas que se usen en casa</i></p>
+<p><b>Del mantenimiento industrial al desarrollo de software</b> 🔧➡️💻</p>
+<p>Java · Bases de datos · Web</p>
 
 <p>
-  <img src="https://img.shields.io/badge/📍-Alagón,_Zaragoza-1f6feb?style=flat-square" />
+  <img src="https://img.shields.io/badge/🔧-Reconversión_a_programación-1f6feb?style=flat-square" />
   <img src="https://img.shields.io/badge/🎓-Estudiante-238636?style=flat-square" />
   <img src="https://img.shields.io/badge/☕-Java_lover-b07219?style=flat-square" />
 </p>
@@ -16,6 +16,7 @@
 
 ### 🧑‍💻 Sobre mí
 
+- 🔧 Vengo del mundo del mantenimiento industrial y me estoy reconvirtiendo a la programación.
 - 📚 Estudio desarrollo de software: **Programación, Bases de Datos, Entornos de Desarrollo y Lenguaje de Marcas**.
 - 🛠️ Aquí subo mis prácticas de clase y mis proyectos personales.
 
