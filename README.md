@@ -2,11 +2,12 @@
 
 <h1>¡Hola! Soy Cristian 👋</h1>
 <p><b>Del mantenimiento industrial al desarrollo de software</b> 🔧➡️💻</p>
-<p>Java · Bases de datos · Web</p>
+<p>Estudiante de DAM · Java · Android · Bases de datos · Web</p>
 
 <p>
   <img src="https://img.shields.io/badge/🔧-Reconversión_a_programación-1f6feb?style=flat-square" />
-  <img src="https://img.shields.io/badge/🎓-Estudiante-238636?style=flat-square" />
+  <img src="https://img.shields.io/badge/🎓-DAM_·_Multiplataforma-238636?style=flat-square" />
+  <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img src="https://img.shields.io/badge/☕-Java_lover-b07219?style=flat-square" />
 </p>
 
@@ -17,7 +18,8 @@
 ### 🧑‍💻 Sobre mí
 
 - 🔧 Vengo del mundo del mantenimiento industrial y me estoy reconvirtiendo a la programación.
-- 📚 Estudio desarrollo de software: **Programación, Bases de Datos, Entornos de Desarrollo y Lenguaje de Marcas**.
+- 🎓 Estudio **DAM (Desarrollo de Aplicaciones Multiplataforma)**: Programación, Bases de Datos, Entornos de Desarrollo, Lenguaje de Marcas y desarrollo para Android.
+- 📱 Me interesa crear apps útiles para el día a día, en móvil, escritorio y web.
 - 🛠️ Aquí subo mis prácticas de clase y mis proyectos personales.
 
 ### 🚧 En desarrollo
@@ -46,7 +48,7 @@
 ### 🧰 Tecnologías
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,html,css,js,mysql,git,github,idea,vscode&perline=9" alt="Tecnologías" />
+  <img src="https://skillicons.dev/icons?i=java,androidstudio,html,css,js,mysql,git,github,idea,vscode&perline=10" alt="Tecnologías" />
 </p>
 
 ### 📂 Trabajos de clase
